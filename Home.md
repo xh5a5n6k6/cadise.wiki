@@ -1,10 +1,10 @@
-# Welcome to the cadise wiki!
+## Welcome to the cadise wiki!
 
-# Engine Plan
-  - ## Documentation
+## Engine Plan
+  - ### Documentation
     - **Doxygen**: for code doc generation
     - **Sphnix + Breathe + Exhale**: for full doc generation
     - **Read the Docs**: for hosting doc on website (via GitHub)
 
-  - ## Package (Dependency) Management
+  - ### Package (Dependency) Management
     - **Conan**: not yet decided?
