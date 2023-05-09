@@ -7,4 +7,4 @@
     - **Read the Docs**: for hosting doc on website (via GitHub)
 
   - ### Package (Dependency) Management
-    - **Conan**: not yet decided?
+    - **Conan**: not yet decided? (where do we maintain our own custom libraries?)
