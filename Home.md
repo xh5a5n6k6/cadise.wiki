@@ -10,3 +10,6 @@
   - ### Package (Dependency) Management
     - **Conan**: not yet decided? (where do we maintain our own custom libraries? public/private repository?)
     - **CMake**: do we use CMake on both package managing and building process?
+
+  - ### Cadise Editor (GUI), First Phase
+    - Capable of loading a scene file and rendering it (with progress preview)
