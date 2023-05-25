@@ -1,3 +1,3 @@
-## Prerequisite
+## Prerequisites
 
 ## Building Cadise
