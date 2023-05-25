@@ -1,5 +1,3 @@
-## Welcome to the cadise wiki!
-
 ## Engine Plan
   - ### Cadise Scene Description (CSD)
     - Full system implementation (maybe we can take [MoonRay's RDL2](https://docs.openmoonray.org/getting-started/about/rdl-scene-format/) for reference)
