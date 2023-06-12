@@ -9,7 +9,7 @@
 
   - ### Package (Dependency) Management
     - **Conan**: not yet decided? (where do we maintain our own custom libraries? public/private repository?)
-      - Conan server: **JFrog Artifactory CE (Community Edition)**
+      - Conan server: **JFrog Artifactory Community Edition (CE)**
     - **CMake**: do we use CMake on both package managing and building process?
 
   - ### Cadise Editor (GUI), First Phase
